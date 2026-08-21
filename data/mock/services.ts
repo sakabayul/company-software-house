@@ -1,0 +1,58 @@
+import type { Service } from "@/models/service"
+
+export const services: Service[] = [
+  {
+    id: "service-digital-products",
+    slug: "digital-products",
+    title: "Digital Products",
+    shortDescription: "Customer-facing products designed around real business goals.",
+    description: "From early product direction to a reliable first release, we turn complex ideas into focused digital experiences.",
+    category: "web-application",
+    icon: "Layers3",
+    features: [
+      { id: "feature-product-strategy", title: "Product strategy", description: "Align the product opportunity, audience, and delivery plan." },
+      { id: "feature-product-engineering", title: "Product engineering", description: "Ship a maintainable product foundation ready for growth." },
+    ],
+    benefits: ["Clearer product direction", "Faster path to launch", "Foundation for continuous improvement"],
+    deliverables: ["Product roadmap", "Clickable prototype", "Production-ready release"],
+    featured: true,
+    order: 1,
+    seo: { title: "Digital Product Development", description: "Build a focused digital product with Northstar Digital." },
+  },
+  {
+    id: "service-business-systems",
+    slug: "business-systems",
+    title: "Business Systems",
+    shortDescription: "Operational software that gives teams better visibility and control.",
+    description: "We design business systems that replace manual work with dependable workflows, useful data, and clear ownership.",
+    category: "business-system",
+    icon: "Workflow",
+    features: [
+      { id: "feature-workflows", title: "Connected workflows", description: "Map and simplify the work your team repeats every day." },
+      { id: "feature-visibility", title: "Actionable visibility", description: "Make operational data easier to understand and act on." },
+    ],
+    benefits: ["Less repetitive work", "Fewer operational blind spots", "More consistent execution"],
+    deliverables: ["Workflow maps", "Role-based application", "Team handover"],
+    featured: true,
+    order: 2,
+    seo: { title: "Business System Development", description: "Build better internal systems for your business." },
+  },
+  {
+    id: "service-experience-design",
+    slug: "experience-design",
+    title: "Experience Design",
+    shortDescription: "Clear interfaces that make digital products easier to use.",
+    description: "We create practical, accessible interfaces that help people complete important tasks with less friction.",
+    category: "ui-ux",
+    icon: "PenTool",
+    features: [
+      { id: "feature-research", title: "Research and direction", description: "Ground decisions in user needs and business context." },
+      { id: "feature-interface", title: "Interface systems", description: "Create reusable patterns that keep the product coherent." },
+    ],
+    benefits: ["More confident users", "Consistent product language", "Accessible by default"],
+    deliverables: ["User flows", "Interface designs", "Component guidance"],
+    featured: true,
+    order: 3,
+    seo: { title: "Digital Experience Design", description: "Design clear and accessible digital experiences." },
+  },
+]

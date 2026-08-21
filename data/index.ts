@@ -1,0 +1,6 @@
+export { company } from "@/data/mock/company"
+export { process } from "@/data/mock/process"
+export { projects } from "@/data/mock/projects"
+export { services } from "@/data/mock/services"
+export { technologies } from "@/data/mock/technologies"
+export { testimonials } from "@/data/mock/testimonials"
